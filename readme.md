@@ -18,7 +18,7 @@ IRIS can be accessed from Docker as an "image" (self-contained software package)
 
 2. In order to run, open [docker desktop]
 
-3. Download this [compose.yml](https://github.com/mariavillafane/registration-ui/blob/main/compose.yml) file and execute it via the commandline, by opening the commandline in the folder where this files is downloaded, and instructing (in the commandline):
+3. Download this [compose.yml](https://github.com/mariavillafane/registration-ui/blob/main/compose.yml) file and execute it via the commandline, by opening the commandline in the folder where this file is downloaded, and instructing (in the commandline):
 
 `docker compose up`
 
