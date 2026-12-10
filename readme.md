@@ -36,12 +36,15 @@ docker run -p4000:4000 -it mariavillafane/iris:latest
 docker pull mariavillafane/iris:latest
 ```
 
-These steps are all shown in this short tutorial video: [IRIS 101: Installation - Run Docker Image](https://youtu.be/MpDuwIpdbMU).
+These steps are all shown in this short youtube video: [IRIS 101: Installation - Run Docker Image](https://youtu.be/ZC3i1zQu340).
+
+# Tutorials
 
 I am currently working on tutorials to introduce the basic steps for running image registration with IRIS:
 
 [IRIS - Tutorial 01: Open New Project And Set Initial Overlapping of Fixed and Moving images](https://youtu.be/KhX27jSySnA).
 
+with more coming soon
 
 # Development
 
