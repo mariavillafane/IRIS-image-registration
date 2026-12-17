@@ -40,9 +40,11 @@ These steps are all shown in this short youtube video: [IRIS 101: Installation -
 
 # Tutorials
 
-I am currently working on tutorials to introduce the basic steps for running image registration with IRIS:
+Please refer to these first 2 short video tutorials, introducing the basic steps for running image registration with IRIS:
 
 [IRIS - Tutorial 01: Open New Project And Set Initial Overlapping of Fixed and Moving images](https://youtu.be/KhX27jSySnA).
+
+[IRIS - Tutorial 02: Open Results and Apply Obtained Transformation to Additonal Images](https://youtu.be/zXMf0aDbRNw).
 
 with more coming soon
 
